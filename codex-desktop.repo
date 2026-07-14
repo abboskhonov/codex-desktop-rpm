@@ -1,0 +1,6 @@
+[codex-desktop]
+name=Codex Desktop (ChatGPT) for Fedora
+baseurl=https://abboskhonov.github.io/codex-desktop-rpm/repodata
+enabled=1
+gpgcheck=0
+repo_gpgcheck=0
